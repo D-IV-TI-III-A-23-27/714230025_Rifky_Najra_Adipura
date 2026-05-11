@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visualisasi Arsitektur CNN</title>
+    <link rel="icon" type="image/jpeg" href="assets/Logo.jpeg">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="background-grid"></div>
+
+    <header class="hero">
+        <div class="hero-content">
+            <span class="badge">
+                Artificial Intelligence
+            </span>
+            <h1>
+                Visualisasi Arsitektur
+                <span>Convolutional Neural Network</span>
+            </h1>
+            <p>
+                Simulasi proses CNN menggunakan HTML, CSS,
+                dan JavaScript dengan tampilan modern,
+                interaktif, dan responsif.
+            </p>
+
+            <button id="startBtn">
+                Mulai Simulasi
+            </button>
+
+            <div class="simulation-status" id="simulationStatus">
+                Status: Belum dimulai
+            </div>
+
+        </div>
+    </header>
+
+    <section class="architecture-section" id="cnnSection">
+        <div class="architecture-title">
+            <h2>Alur Pemrosesan CNN</h2>
+            <p>
+                Visualisasi tahapan pemrosesan data gambar
+                pada Convolutional Neural Network.
+            </p>
+        </div>
+        <div class="cnn-flow">
+
+            <div class="cnn-layer">
+                <div class="layer-number">
+                    01
+                </div>
+                <h3>Input Layer</h3>
+                <div class="image-preview">
+                    <div class="pixel-grid"></div>
+                </div>
+                <p>
+                    Tahap awal berupa citra input yang
+                    akan diproses oleh model CNN.
+                </p>
+            </div>
+            <div class="flow-arrow">➜</div>
+
+            <div class="cnn-layer">
+                <div class="layer-number">
+                    02
+                </div>
+                <h3>Convolution Layer</h3>
+                <div class="convolution-box">
+                    <div class="kernel"></div>
+                </div>
+                <p>
+                    Melakukan ekstraksi fitur menggunakan
+                    filter atau kernel convolution.
+                </p>
+            </div>
+            <div class="flow-arrow">➜</div>
+
+            <div class="cnn-layer">
+                <div class="layer-number">
+                    03
+                </div>
+                <h3>ReLU Activation</h3>
+                <div class="relu-chart">
+                    <div class="relu-line"></div>
+                </div>
+                <p>
+                    Fungsi aktivasi untuk meningkatkan
+                    kemampuan pembelajaran model.
+                </p>
+            </div>
+            <div class="flow-arrow">➜</div>
+
+            <div class="cnn-layer">
+                <div class="layer-number">
+                    04
+                </div>
+                <h3>Pooling Layer</h3>
+                <div class="pooling-box">
+                    <div class="pool-grid big"></div>
+                    <div class="pool-grid small"></div>
+                </div>
+                <p>
+                    Mengurangi dimensi data dan
+                    mempertahankan fitur penting.
+                </p>
+            </div>
+            <div class="flow-arrow">➜</div>
+
+            <div class="cnn-layer">
+                <div class="layer-number">
+                    05
+                </div>
+                <h3>Fully Connected</h3>
+                <div class="network">
+                    <div class="nodes-column">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                    <div class="nodes-column">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </div>
+                <p>
+                    Tahap klasifikasi berdasarkan fitur
+                    hasil ekstraksi CNN.
+                </p>
+            </div>
+            <div class="flow-arrow">➜</div>
+
+            <div class="cnn-layer">
+                <div class="layer-number">
+                    06
+                </div>
+                <h3>Output Layer</h3>
+                <div class="output-box">
+                    <div class="prediction">
+                        CAT
+                    </div>
+                </div>
+                <p>
+                    Hasil akhir berupa prediksi objek gambar.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section class="process-section">
+        <div class="section-title">
+            <span>01</span>
+            <h2>Bagaimana CNN Bekerja?</h2>
+            <p>
+                CNN bekerja dengan mengekstraksi fitur dari gambar
+                menggunakan convolution layer, kemudian melakukan
+                aktivasi, pooling, dan klasifikasi.
+            </p>
+        </div>
+        <div class="process-container">
+            <div class="process-card">
+                <div class="process-icon">📷</div>
+                <h3>Input Gambar</h3>
+                <p>
+                    Sistem menerima gambar sebagai data input
+                    untuk diproses oleh jaringan CNN.
+                </p>
+            </div>
+            <div class="process-card">
+                <div class="process-icon">🧠</div>
+                <h3>Convolution</h3>
+                <p>
+                    Kernel melakukan scanning pada gambar
+                    untuk mengambil fitur penting.
+                </p>
+            </div>
+            <div class="process-card">
+                <div class="process-icon">⚡</div>
+                <h3>ReLU</h3>
+                <p>
+                    Fungsi aktivasi digunakan untuk
+                    meningkatkan kemampuan model.
+                </p>
+            </div>
+            <div class="process-card">
+                <div class="process-icon">📉</div>
+                <h3>Pooling</h3>
+                <p>
+                    Mengurangi dimensi data dan
+                    mempertahankan fitur penting.
+                </p>
+            </div>
+            <div class="process-card">
+                <div class="process-icon">🎯</div>
+                <h3>Output</h3>
+                <p>
+                    Sistem menghasilkan prediksi
+                    berdasarkan proses klasifikasi.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section class="step-section">
+        <div class="section-title">
+            <span>02</span>
+            <h2>Proses CNN Langkah demi Langkah</h2>
+            <p>
+                Tahapan detail pemrosesan data pada
+                Convolutional Neural Network.
+            </p>
+        </div>
+        <div class="timeline">
+            <div class="timeline-item">
+                <div class="timeline-number">1</div>
+                <div class="timeline-content">
+                    <h3>Menerima Input</h3>
+                    <p>
+                        Gambar diterima sebagai input awal
+                        dan diubah menjadi matriks pixel.
+                    </p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-number">2</div>
+                <div class="timeline-content">
+                    <h3>Ekstraksi Fitur</h3>
+                    <p>
+                        Kernel convolution melakukan scanning
+                        untuk mendeteksi pola tertentu.
+                    </p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-number">3</div>
+                <div class="timeline-content">
+                    <h3>Aktivasi ReLU</h3>
+                    <p>
+                        Fungsi ReLU menghilangkan nilai negatif
+                        agar model lebih efektif.
+                    </p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-number">4</div>
+                <div class="timeline-content">
+                    <h3>Pooling Layer</h3>
+                    <p>
+                        Ukuran feature map diperkecil
+                        untuk efisiensi komputasi.
+                    </p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-number">5</div>
+                <div class="timeline-content">
+                    <h3>Klasifikasi</h3>
+                    <p>
+                        Fully connected layer menentukan
+                        hasil akhir prediksi gambar.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="advantages-section">
+        <div class="section-title">
+            <span>03</span>
+            <h2>Kelebihan dan Kekurangan CNN</h2>
+            <p>
+                Analisis singkat mengenai keunggulan dan
+                keterbatasan Convolutional Neural Network.
+            </p>
+        </div>
+        <div class="adv-grid">
+            <div class="adv-card positive">
+                <h3>Kelebihan</h3>
+                <ul>
+                    <li>Akurat untuk image classification</li>
+                    <li>Otomatis mendeteksi fitur</li>
+                    <li>Cocok untuk computer vision</li>
+                    <li>Digunakan pada AI modern</li>
+                    <li>Mampu mengenali pola kompleks</li>
+                </ul>
+            </div>
+            <div class="adv-card negative">
+                <h3>Kekurangan</h3>
+                <ul>
+                    <li>Membutuhkan data besar</li>
+                    <li>Training memerlukan GPU</li>
+                    <li>Komputasi cukup berat</li>
+                    <li>Model lebih kompleks</li>
+                    <li>Membutuhkan tuning parameter</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="information-section">
+        <div class="info-card">
+            <h3>Pengertian CNN</h3>
+            <p>
+                Convolutional Neural Network (CNN)
+                adalah salah satu arsitektur Deep Learning
+                yang digunakan untuk pengolahan citra digital
+                dan computer vision.
+            </p>
+        </div>
+        <div class="info-card">
+            <h3>Fungsi CNN</h3>
+            <p>
+                CNN digunakan untuk image classification,
+                object detection, facial recognition,
+                dan berbagai implementasi Artificial Intelligence.
+            </p>
+        </div>
+        <div class="info-card">
+            <h3>Teknologi</h3>
+            <p>
+                Website dibuat menggunakan HTML sebagai struktur,
+                CSS sebagai desain dan animasi,
+                serta JavaScript untuk simulasi interaktif.
+            </p>
+        </div>
+    </section>
+    <div class="creator-info">
+        <h3>Pembuat Proyek</h3>
+        <p>
+            Nama: Rifky Najra Adipura
+        </p>
+        <p>
+            NPM: 714230025
+        </p>
+
+        <p>
+            Kelas: D4 Teknik Informatika 3A
+        </p>
+    </div>
+
+    <footer>
+        <p>
+            CNN Architecture Visualization — HTML CSS JavaScript
+        </p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
